@@ -1,0 +1,28 @@
+{
+  "name": "lavajato-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitoriaAlbuquerque07/lavajato-api.git"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+  "url": "https://github.com/vitoriaAlbuquerque07/lavajato-api/issues"
+  },
+ "homepage": "https://github.com/vitoriaAlbuquerque07/lavajato-api#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11",
+    "postgres": "^3.4.7"
+  }
+}
